@@ -22,9 +22,9 @@ j'aime bien le chocolat, c'est bon.
 
 
 
-\## Aperçu
+## Aperçu
 
-!\[Capture du site](docs/capture.png)
+![Capture du site](docs/capture.png)
 
 
 
